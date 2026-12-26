@@ -259,7 +259,7 @@ services:
     networks:
       - temporal-network
     ports:
-      - '127.0.0.1:8080:8080'
+      - '127.0.0.1:8089:8080'
 
 volumes:
   postgres-volume:
@@ -276,7 +276,7 @@ volumes:
 
 networks:
   postiz-network:
-    external: false
+    external: true
   temporal-network:
     driver: bridge
     name: temporal-network
